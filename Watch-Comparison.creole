@@ -1,9 +1,42 @@
 || Pebble Classic | Pebble Steel | Pebble Time | Pebble Time Steel | Pebble Time Round | Pebble 2 / Pebble 2 HR | Pebble Time 2
--:|:-:|:-:|:-:|:-:|:-:|:-:|:-:
-**Codename** | Tintin | Bianca | Snowy | Bobby Smiles | Spalding| Silk | Robert
-**[Platform name](http://developer.getpebble.com/guides/#hardware-comparison)** | Aplite | Aplite | Basalt | Basalt | Chalk | Diorite | Emery
-**Observed abbreviation** | PW or OG | PS | PT | PTS | PTR | P2 | PT2
-**Announced**| [April 11, 2012](https://www.kickstarter.com/projects/597507018/pebble-e-paper-watch-for-iphone-and-android/posts/205903) on Kickstarter | [January 26, 2014](https://blog.getpebble.com/2014/01/06/pebble-steel-ces-2014/) at CES 2014 | [February 24, 2015](https://www.kickstarter.com/projects/597507018/pebble-time-awesome-smartwatch-no-compromises/posts/1145538) on Kickstarter | [March 3, 2015](https://www.kickstarter.com/projects/597507018/pebble-time-awesome-smartwatch-no-compromises/posts/1151421) on  Kickstarter | [September 23, 2015](https://blog.getpebble.com/2015/09/23/timeround/) online | [May 24th, 2016](https://www.kickstarter.com/projects/597507018/pebble-2-time-2-and-core-an-entirely-new-3g-ultra) on Kickstarter | [May 24th, 2016](https://www.kickstarter.com/projects/597507018/pebble-2-time-2-and-core-an-entirely-new-3g-ultra) on Kickstarter
+|**Codename** | Tintin | Bianca | Snowy | Bobby Smiles | Spalding| Silk | Robert
+|**Platform name** | Aplite | Aplite | Basalt | Basalt | Chalk | Diorite | Emery
+|**Observed abbreviation** | PW or OG | PS | PT | PTS | PTR | P2 | PT2
+|**Announced**| April 11, 2012 on Kickstarter | January 26, 2014 at CES 2014 | February 24, 2015 on Kickstarter | March 3, 2015 on  Kickstarter | September 23, 2015 online | May 24th, 2016 on Kickstarter | May 24th, 2016 on Kickstarter
+|**Kickstarter prices** | $99-$125 | N/A | $159-$179 | $240-$250 | N/A |  $99-$109 | $169-$179
+|**Retail release date** | July 2013 | June 2014 | July 2015 | October 2015 | November 2015 | Est September 2016 | Est December 2016
+|**Launch MSRP** | $149 | $249 | $199 | $299 | $249 | $129 | $199
+|**Current MSRP** | $99 | $149 | $149 | $249 | $249 | $129 | $199
+|**Lowest sale price** | $79 | $149 | $129 | $199 | $225 | N/A | N/A
+|**Battery life** | 7 days | 7 days | 7 days | 10 days | 2 days | 7 days | 10 days
+|**Battery capacity** | 130&nbsp;mAh | 130&nbsp;mAh | 150&nbsp;mAh | 250&nbsp;mAh ^FCCID&nbsp;RGQ-511,Internal&nbsp;Photos.pdf,pg&nbsp;5 | 56&nbsp;mAh | ? | ?
+|**Number of displayed colors** | 2 (Black & White) | 2 (Black & White) | 64 colors | 64 colors | 64 colors | 2 (Black & White)  | 64 colors  
+|**Display area** | 510&nbsp;mm² | 510&nbsp;mm² | 471&nbsp;mm²| 471&nbsp;mm²| 495&nbsp;mm² | ?&nbsp;mm² | ?&nbsp;mm²
+|**Display size (diagonal)** | 32&nbsp;mm | 32&nbsp;mm | 31&nbsp;mm | 31&nbsp;mm | 25&nbsp;mm | ?&nbsp;mm | ?&nbsp;mm
+|**Display pixels** | 144×168 | 144×168 | 144×168 | 144×168 | 180x180 | 144×168 | 200×228
+|**Pixel pitch**| 0.145&nbsp;mm (174&nbsp;ppi)|0.145&nbsp;mm (174&nbsp;ppi)| 0.1395&nbsp;mm (181&nbsp;ppi)|0.1395&nbsp;mm (181&nbsp;ppi)|0.1395&nbsp;mm (181&nbsp;ppi) | 0.145&nbsp;mm (174&nbsp;ppi) | 0.125&nbsp;mm (202&nbsp;ppi)
+|**No "rainbow screen effect"** | | ? | ? | ? | ?
+|**Polarized sunglasses OK** | | | ? | ? | ? | ? | ?
+|**Screen tearing defect eliminated** | | | ? | ? | ? | ? | ?
+|**Optical Bonded display** | | | | ? |   | ? | ?
+|**Knurled buttons** | | | | ? | | ?
+|**Microphone** | | | ? | ? | ? | ? | ?
+|**Compass** | ? | ? | ? | ? | ? |  | ?
+|**Heart Rate Monitor** | | |   |   |   | ? (P2 HR only) | ?
+|**Curved case-back** | | | ? | ? | | | ?
+|| **Pebble Classic** | **Pebble Steel** | **Pebble Time** | **Pebble Time Steel** | **Pebble Time Round** | **Pebble 2 / Pebble 2 HR** | **Pebble Time 2**
+|**Water resistance** | 5 ATM | 5 ATM | 30M (ISO22810) | 30M (ISO22810) | IPX7 | 30m | 30m
+|**Case material** | Polycarbonate | Stainless Steel | Polycarbonate | Stainless Steel | Stainless Steel | Polycarbonate + 10% Glass Fiber | 316L Marine Grade Stainless Steel
+|**Case colors** | Jet Black, Artic White & Cherry Red (other colors, out of production) | Black Matte or Brushed Stainless | Black, White, and Red | Gunmetal Black, Silver, and Gold | Black, Silver, and Rose Gold \(14 mm only\) | Black, White, Aqua, Flame, Lime | PVD finishes: Black, Silver, Gold
+|**Bezel material** | Polycarbonate | Stainless Steel | Stainless Steel  | Stainless Steel | Stainless Steel | Stainless Steel | Stainless Steel
+|**Surface Finish (when used)**| n/a | PVD (black only) | PVD (bezel) | PVD (all colors) | unknown | Polycarbonate | PVD
+|**Crystal material** | Polycarbonate | Flat Gorilla Glass | Curved Gorilla Glass | Curved Gorilla Glass | Subtly Curved Gorilla Glass | Flat Gorilla Glass 3 | Curved Gorilla Glass 3
+
+|| Pebble Classic | Pebble Steel | Pebble Time | Pebble Time Steel | Pebble Time Round | Pebble 2 / Pebble 2 HR | Pebble Time 2
+|**Codename** | Tintin | Bianca | Snowy | Bobby Smiles | Spalding| Silk | Robert
+|**Platform name** | Aplite | Aplite | Basalt | Basalt | Chalk | Diorite | Emery
+|**Observed abbreviation** | PW or OG | PS | PT | PTS | PTR | P2 | PT2
+|**Announced**| April 11, 201207018/pebble-e-paper-watch-for-iphone-and-android/posts/205903) on Kickstarter | [January 26, 2014](https://blog.getpebble.com/2014/01/06/pebble-steel-ces-2014/) at CES 2014 | [February 24, 2015](https://www.kickstarter.com/projects/597507018/pebble-time-awesome-smartwatch-no-compromises/posts/1145538) on Kickstarter | [March 3, 2015](https://www.kickstarter.com/projects/597507018/pebble-time-awesome-smartwatch-no-compromises/posts/1151421) on  Kickstarter | [September 23, 2015](https://blog.getpebble.com/2015/09/23/timeround/) online | [May 24th, 2016](https://www.kickstarter.com/projects/597507018/pebble-2-time-2-and-core-an-entirely-new-3g-ultra) on Kickstarter | [May 24th, 2016](https://www.kickstarter.com/projects/597507018/pebble-2-time-2-and-core-an-entirely-new-3g-ultra) on Kickstarter
 **Kickstarter prices** | $99-$125 | N/A | $159-$179 | $240-$250 | N/A |  $99-$109 | $169-$179
 **Retail release date** | July 2013 | June 2014 | July 2015 | October 2015 | November 2015 | Est September 2016 | Est December 2016
 **Launch MSRP** | $149 | $249 | $199 | $299 | $249 | $129 | $199
@@ -56,3 +89,5 @@
 **CPU speed (mfg. rating)** | [120 MHz](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1575/LN1433) | 120 MHz | [180 MHz](http://www.st.com/web/en/catalog/mmc/FM141/SC1169/SS1577?sc=stm32f4) | 180 MHz | 180 MHz
 **[FPU \(Floating Point Unit\)](http://en.wikipedia.org/wiki/Floating-point_unit)** | | | [✓ (unsupported)](http://www.reddit.com/r/pebbledevelopers/comments/314uvg/what_would_you_like_to_know_about_pebble_sdk_30/cpz2y8e?context=1) | [✓ (unsupported)](http://www.reddit.com/r/pebbledevelopers/comments/314uvg/what_would_you_like_to_know_about_pebble_sdk_30/cpz2y8e?context=1) | [✓ (unsupported)](http://www.reddit.com/r/pebbledevelopers/comments/314uvg/what_would_you_like_to_know_about_pebble_sdk_30/cpz2y8e?context=1) | [✓ (unsupported)](http://www.reddit.com/r/pebbledevelopers/comments/314uvg/what_would_you_like_to_know_about_pebble_sdk_30/cpz2y8e?context=1) | [✓ (unsupported)](http://www.reddit.com/r/pebbledevelopers/comments/314uvg/what_would_you_like_to_know_about_pebble_sdk_30/cpz2y8e?context=1)
 **FCC ID (RGQ-xxx)**|WATCH, WATCHA|WATCH2|501|511|601|
+
+
