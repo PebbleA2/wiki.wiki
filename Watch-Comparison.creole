@@ -1,4 +1,4 @@
-|| Pebble Classic | Pebble Steel | Pebble Time | Pebble Time Steel | Pebble Time Round | Pebble 2 / Pebble 2 HR | Pebble Time 2
+|| **Pebble Classic** | **Pebble Steel** | **Pebble Time** | **Pebble Time Steel** | **Pebble Time Round** | **Pebble 2 / Pebble 2 HR** | **Pebble Time 2**
 |**Codename** | Tintin | Bianca | Snowy | Bobby Smiles | Spalding| Silk | Robert
 |**Platform name** | Aplite | Aplite | Basalt | Basalt | Chalk | Diorite | Emery
 |**Observed abbreviation** | PW or OG | PS | PT | PTS | PTR | P2 | PT2
@@ -9,21 +9,21 @@
 |**Current MSRP** | $99 | $149 | $149 | $249 | $249 | $129 | $199
 |**Lowest sale price** | $79 | $149 | $129 | $199 | $225 | N/A | N/A
 |**Battery life** | 7 days | 7 days | 7 days | 10 days | 2 days | 7 days | 10 days
-|**Battery capacity** | 130&nbsp;mAh | 130&nbsp;mAh | 150&nbsp;mAh | 250&nbsp;mAh ^FCCID&nbsp;RGQ-511,Internal&nbsp;Photos.pdf,pg&nbsp;5 | 56&nbsp;mAh | ? | ?
+|**Battery capacity** | 130 mAh | 130 mAh | 150 mAh | 250 mAh  | 56 mAh | ? | ?
 |**Number of displayed colors** | 2 (Black & White) | 2 (Black & White) | 64 colors | 64 colors | 64 colors | 2 (Black & White)  | 64 colors  
-|**Display area** | 510&nbsp;mm² | 510&nbsp;mm² | 471&nbsp;mm²| 471&nbsp;mm²| 495&nbsp;mm² | ?&nbsp;mm² | ?&nbsp;mm²
-|**Display size (diagonal)** | 32&nbsp;mm | 32&nbsp;mm | 31&nbsp;mm | 31&nbsp;mm | 25&nbsp;mm | ?&nbsp;mm | ?&nbsp;mm
+|**Display area** | 510 mm² | 510 mm² | 471 mm²| 471 mm²| 495 mm² | ? mm² | ? mm²
+|**Display size (diagonal)** | 32 mm | 32 mm | 31 mm | 31 mm | 25 mm | ? mm | ? mm
 |**Display pixels** | 144×168 | 144×168 | 144×168 | 144×168 | 180x180 | 144×168 | 200×228
-|**Pixel pitch**| 0.145&nbsp;mm (174&nbsp;ppi)|0.145&nbsp;mm (174&nbsp;ppi)| 0.1395&nbsp;mm (181&nbsp;ppi)|0.1395&nbsp;mm (181&nbsp;ppi)|0.1395&nbsp;mm (181&nbsp;ppi) | 0.145&nbsp;mm (174&nbsp;ppi) | 0.125&nbsp;mm (202&nbsp;ppi)
-|**No "rainbow screen effect"** | | ? | ? | ? | ?
-|**Polarized sunglasses OK** | | | ? | ? | ? | ? | ?
-|**Screen tearing defect eliminated** | | | ? | ? | ? | ? | ?
-|**Optical Bonded display** | | | | ? |   | ? | ?
-|**Knurled buttons** | | | | ? | | ?
-|**Microphone** | | | ? | ? | ? | ? | ?
-|**Compass** | ? | ? | ? | ? | ? |  | ?
-|**Heart Rate Monitor** | | |   |   |   | ? (P2 HR only) | ?
-|**Curved case-back** | | | ? | ? | | | ?
+|**Pixel pitch**| 0.145 mm (174 ppi)|0.145 mm (174 ppi)| 0.1395 mm (181 ppi)|0.1395 mm (181 ppi)|0.1395 mm (181 ppi) | 0.145 mm (174 ppi) | 0.125 mm (202 ppi)
+|**No "rainbow screen effect"** | | ✓ | ✓ | ✓ | ✓ | ? | ?
+|**Polarized sunglasses OK** | | | ✓ | ✓ | ✓ | ? | ?
+|**Screen tearing defect eliminated** | | | ✓ | ✓ | ✓ | ✓ | ✓
+|**Optical Bonded display** | | | | ✓ |   | ✓ | ✓
+|**Knurled buttons** | | | | ✓ | | ✓
+|**Microphone** | | | ✓ | ✓ | ✓ | ✓ | ✓
+|**Compass** | ✓ | ✓ | ✓ | ✓ | ✓ |  | ✓
+|**Heart Rate Monitor** | | |   |   |   | ✓ (P2 HR only) | ✓
+|**Curved case-back** | | | ✓ | ✓ | | | ✓
 || **Pebble Classic** | **Pebble Steel** | **Pebble Time** | **Pebble Time Steel** | **Pebble Time Round** | **Pebble 2 / Pebble 2 HR** | **Pebble Time 2**
 |**Water resistance** | 5 ATM | 5 ATM | 30M (ISO22810) | 30M (ISO22810) | IPX7 | 30m | 30m
 |**Case material** | Polycarbonate | Stainless Steel | Polycarbonate | Stainless Steel | Stainless Steel | Polycarbonate + 10% Glass Fiber | 316L Marine Grade Stainless Steel
@@ -31,63 +31,27 @@
 |**Bezel material** | Polycarbonate | Stainless Steel | Stainless Steel  | Stainless Steel | Stainless Steel | Stainless Steel | Stainless Steel
 |**Surface Finish (when used)**| n/a | PVD (black only) | PVD (bezel) | PVD (all colors) | unknown | Polycarbonate | PVD
 |**Crystal material** | Polycarbonate | Flat Gorilla Glass | Curved Gorilla Glass | Curved Gorilla Glass | Subtly Curved Gorilla Glass | Flat Gorilla Glass 3 | Curved Gorilla Glass 3
-
-|| Pebble Classic | Pebble Steel | Pebble Time | Pebble Time Steel | Pebble Time Round | Pebble 2 / Pebble 2 HR | Pebble Time 2
-|**Codename** | Tintin | Bianca | Snowy | Bobby Smiles | Spalding| Silk | Robert
-|**Platform name** | Aplite | Aplite | Basalt | Basalt | Chalk | Diorite | Emery
-|**Observed abbreviation** | PW or OG | PS | PT | PTS | PTR | P2 | PT2
-|**Announced**| April 11, 201207018/pebble-e-paper-watch-for-iphone-and-android/posts/205903) on Kickstarter | [January 26, 2014](https://blog.getpebble.com/2014/01/06/pebble-steel-ces-2014/) at CES 2014 | [February 24, 2015](https://www.kickstarter.com/projects/597507018/pebble-time-awesome-smartwatch-no-compromises/posts/1145538) on Kickstarter | [March 3, 2015](https://www.kickstarter.com/projects/597507018/pebble-time-awesome-smartwatch-no-compromises/posts/1151421) on  Kickstarter | [September 23, 2015](https://blog.getpebble.com/2015/09/23/timeround/) online | [May 24th, 2016](https://www.kickstarter.com/projects/597507018/pebble-2-time-2-and-core-an-entirely-new-3g-ultra) on Kickstarter | [May 24th, 2016](https://www.kickstarter.com/projects/597507018/pebble-2-time-2-and-core-an-entirely-new-3g-ultra) on Kickstarter
-**Kickstarter prices** | $99-$125 | N/A | $159-$179 | $240-$250 | N/A |  $99-$109 | $169-$179
-**Retail release date** | July 2013 | June 2014 | July 2015 | October 2015 | November 2015 | Est September 2016 | Est December 2016
-**Launch MSRP** | $149 | $249 | $199 | $299 | $249 | $129 | $199
-**Current MSRP** | $99 | $149 | $149 | $249 | $249 | $129 | $199
-**Lowest sale price** | $79 | $149 | $129 | $199 | $225 | N/A | N/A
-**Battery life** | 7 days | 7 days | 7 days | 10 days | 2 days | 7 days | 10 days
-[**Battery capacity**](https://www.reddit.com/r/pebble/wiki/tech_specs#wiki_power_.26amp.3B_battery) | 130&nbsp;mAh | 130&nbsp;mAh | 150&nbsp;mAh | 250&nbsp;mAh [^FCCID&nbsp;RGQ-511,Internal&nbsp;Photos.pdf,pg&nbsp;5](https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm?mode=Exhibits&RequestTimeout=500&calledFromFrame=N&application_id=79JMwVyFFK2p%2Bjx%2BVSVeRA%3D%3D&fcc_id=RGQ-511) | [56&nbsp;mAh](http://www.kurzschluss-blog.de/2016/06/shit-wasserschaden-in-meiner-uhr-pebble.html) | ? | ?
-**Number of displayed colors** | 2 (Black & White) | 2 (Black & White) | [64 colors](http://developer.getpebble.com/tools/color-picker/) | [64 colors](http://developer.getpebble.com/tools/color-picker/) | [64 colors](http://developer.getpebble.com/tools/color-picker/) | 2 (Black & White)  | [64 colors](http://developer.getpebble.com/tools/color-picker/) 
-**Display area** | 510&nbsp;mm² | 510&nbsp;mm² | 471&nbsp;mm²| 471&nbsp;mm²| 495&nbsp;mm² | ?&nbsp;mm² | ?&nbsp;mm²
-**Display size (diagonal)** | 32&nbsp;mm | 32&nbsp;mm | 31&nbsp;mm | 31&nbsp;mm | 25&nbsp;mm | ?&nbsp;mm | ?&nbsp;mm
-**Display pixels** | 144×168 | 144×168 | 144×168 | 144×168 | 180 [⌀](https://en.wikipedia.org/wiki/Diameter#Diameter_symbol "diameter") | 144×168 | 200×228
-**Pixel pitch**| 0.145&nbsp;mm (174&nbsp;ppi)|0.145&nbsp;mm (174&nbsp;ppi)| 0.1395&nbsp;mm (181&nbsp;ppi)|0.1395&nbsp;mm (181&nbsp;ppi)|0.1395&nbsp;mm (181&nbsp;ppi) | 0.145&nbsp;mm (174&nbsp;ppi) | 0.125&nbsp;mm (202&nbsp;ppi)
-**[No "rainbow screen effect"](http://www.reddit.com/r/pebble/wiki/faq#wiki_q.3A_rainbow_screen.3F_screen_discoloration.2Fmura.2Fblotchy.3F)** | | ✓ | ✓ | ✓ | ✓
-**[Polarized sunglasses OK](http://i.imgur.com/e5Cd74B.jpg)** | | | [✓*](http://www.reddit.com/r/IAmA/comments/2x5aj4/were_eric_migicovsky_the_creators_of_pebble_time/cox3phb) | [✓*](http://www.reddit.com/r/IAmA/comments/2x5aj4/were_eric_migicovsky_the_creators_of_pebble_time/cox3phb) | [✓*](http://www.reddit.com/r/IAmA/comments/2x5aj4/were_eric_migicovsky_the_creators_of_pebble_time/cox3phb) | ? | ?
-**[Screen tearing defect eliminated](http://www.reddit.com/r/pebble/wiki/faq#wiki_q.3A_my_pebble.27s_screen_is_scrambled_.2F_tearing_.2F_distorted_.2F_has_lines_in_it._how_can_i_fix_this.3F)** | | | ✓ | ✓ | ✓ | [✓](https://www.reddit.com/r/IAmA/comments/4kvpyc/were_eric_migicovsky_team_pebble_makers_of_pebble/d3i5yju) | ✓
-**[Optical Bonded display](http://en.wikipedia.org/wiki/Optical_bonding)** | | | | ✓ |   | ✓ | ✓
-**[Knurled buttons](http://en.wikipedia.org/wiki/Knurling)** | | | | ✓ | | ✓
-**Microphone** | | | ✓ | ✓ | ✓ | ✓ | ✓
-**Compass** | ✓ | ✓ | ✓ | ✓ | ✓ |  | ✓
-**Heart Rate Monitor** | | |   |   |   | ✓ (P2 HR only) | ✓
-**Curved case-back** | | | [✓*](http://i.imgur.com/02i7WOO.jpg) | [✓*](http://i.imgur.com/qISZd96.jpg) | | | ✓
+|**Weight (with included band)** | 37 g | 56 g (leather band), 99 g (steel band) | 42.5 g | 62.3 g (leather band), 116.3 g (steel band) | 28 g (14 mm), 32 g (20 mm) | 31.7 g | 64.6 g
+|**Length** | 41 mm (52 incl. lugs) | 38 mm (46 incl. lugs) | 40.5 mm (47 incl. lugs) | 40.5 mm (47 incl. lugs) | 38.5 mm | 39.5 mm | 40.5 mm
+|**Width (w/o buttons)** | 33 mm | 34.1 mm | 37.5 mm| 37.5 mm | 38.5 mm | 30.2 mm | 37.5 mm
+|**Thickness** | 11.5 mm | 10.3 mm | 9.5 mm| 10.5 mm | 7.5 mm | 9.8 mm (11.3 mm with HRM) | 10.8 mm
+|**Volume (approx)** | 15.6 mL | 13.3 mL | 15.4 mL | 15.4 mL | 11.1 mL | ? | ?
+|**Watch band size** | 22 mm | Proprietary center lug 22mm | 22 mm | 22 mm | 14 mm / 20 mm | 22mm | 22mm
+|**Included bands** | Color matched silicone (white, pink, green, blue), black TPU rubber (black, red, orange)  | Black Leather | Color matched silicone | Color matched metal *or* Color matched leather | Color matched leather | ? | ?
+|**Quick release spring bars** | Aftermarket | | ✓ | ✓ | ✓ | ✓ | ✓
+|**Smartstraps** | | | ✓ | ✓ | ✓ | ✓ (Can't provide power) | ✓
+|**Charge port location** | Left Side | Left Side | Back | Back | Back | Back | Back
 || **Pebble Classic** | **Pebble Steel** | **Pebble Time** | **Pebble Time Steel** | **Pebble Time Round** | **Pebble 2 / Pebble 2 HR** | **Pebble Time 2**
-**Water resistance** | 5 ATM | 5 ATM | 30M ([ISO22810](https://www.reddit.com/r/pebble/comments/30h1k1/clarification_on_the_water_resistance_rating_of/)) | 30M ([ISO22810](https://www.reddit.com/r/pebble/comments/30h1k1/clarification_on_the_water_resistance_rating_of/)) | [IPX7](https://en.wikipedia.org/wiki/IP_Code#Liquid_ingress_protection) | 30m | 30m
-**Case material** | Polycarbonate | Stainless Steel | Polycarbonate | Stainless Steel | Stainless Steel | Polycarbonate + 10% Glass Fiber | 316L Marine Grade Stainless Steel
-**Case colors** | [Jet Black, Artic White & Cherry Red](http://i.imgur.com/afBzY0B.jpg) ([other colors](http://i.imgur.com/kA4mPNn.jpg), out of production) | [Black Matte or Brushed Stainless](http://i.imgur.com/fs25lUn.png) | [Black, White, and Red](http://i.imgur.com/BHS7M9B.png) | [Gunmetal Black, Silver, and Gold](http://i.imgur.com/d3v7sCB.png) | [Black, Silver, and Rose Gold \(14 mm only\)](http://i.imgur.com/D4qaIa3.png) |  Black, White, Aqua, Flame, Lime | PVD finishes: Black, Silver, Gold
-**Bezel material** | Polycarbonate | Stainless Steel | Stainless Steel  | Stainless Steel | Stainless Steel | Stainless Steel | Stainless Steel
-**Surface Finish (when used)**| n/a | PVD (black only) | PVD (bezel) | PVD (all colors) | unknown | Polycarbonate | PVD
-**Crystal material** | Polycarbonate | Flat Gorilla Glass | [Curved](http://i.imgur.com/02i7WOO.jpg) Gorilla Glass | [Curved](http://i.imgur.com/qISZd96.jpg) Gorilla Glass | Subtly Curved Gorilla Glass | Flat Gorilla Glass 3 | Curved Gorilla Glass 3
-**Weight (with included band)** | 37&nbsp;g | 56&nbsp;g&nbsp;(leather&nbsp;band), 99&nbsp;g&nbsp;(steel&nbsp;band) | 42.5&nbsp;g | 62.3&nbsp;g&nbsp;(leather&nbsp;band), 116.3&nbsp;g&nbsp;(steel&nbsp;band) | 28&nbsp;g&nbsp;(14&nbsp;mm), 32&nbsp;g&nbsp;(20&nbsp;mm) | 31.7&nbsp;g | 64.6&nbsp;g
-**Length** | 41 mm (52 incl. lugs) | 38 mm (46 incl. lugs) | 40.5 mm (47 incl. lugs) | 40.5 mm (47 incl. lugs) | 38.5&nbsp;mm | 39.5&nbsp;mm | 40.5&nbsp;mm
-**Width (w/o buttons)** | 33&nbsp;mm | 34.1&nbsp;mm | 37.5&nbsp;mm| 37.5&nbsp;mm | 38.5&nbsp;mm | 30.2&nbsp;mm | 37.5&nbsp;mm
-**Thickness** | 11.5&nbsp;mm | 10.3&nbsp;mm | 9.5&nbsp;mm| 10.5&nbsp;mm | 7.5&nbsp;mm | 9.8&nbsp;mm (11.3&nbsp;mm with HRM) | 10.8&nbsp;mm
-**Volume (approx)** | 15.6 mL | 13.3 mL | 15.4 mL | 15.4 mL | 11.1 mL | ? | ?
-**Watch band size** | 22 mm | Proprietary center lug 22mm | 22 mm | 22 mm | 14 mm / 20 mm | 22mm | 22mm
-**Included bands** | Color matched silicone (white, pink, green, blue), black TPU rubber (black, red, orange)  | Black Leather | Color matched silicone | Color matched metal *or* Color matched leather | Color matched leather | ? | ?
-**[Quick release spring bars](https://www.google.com/search?q=quick-release+spring+bars&tbm=isch)** | Aftermarket | | ✓ | ✓ | ✓ | ✓ | ✓
-**[Smartstraps](http://developer.getpebble.com/smartstraps)** | | | ✓ | ✓ | ✓ | ✓ (Can't provide power) | ✓
-**Charge port location** | Left Side | Left Side | Back | Back | Back | Back | Back
-|| **Pebble Classic** | **Pebble Steel** | **Pebble Time** | **Pebble Time Steel** | **Pebble Time Round** | **Pebble 2 / Pebble 2 HR** | **Pebble Time 2**
-**RGB LED** | | [✓](https://www.youtube.com/watch?v=WMWiICxvRNI) | | | | | 
-**Vibrating motor type** | [Coin/Pancake (Encapsulated)](https://d3nevzfk7ii3be.cloudfront.net/igi/fIhbnhAFIdO6XAsY.huge) | [Coin/Pancake (Encapsulated)](http://i.imgur.com/Sg5M79t.png) | [Pager Motor/ERM (Open)](https://d3nevzfk7ii3be.cloudfront.net/igi/wxIL1BxhhFNGNUjA.huge) | [Pager Motor/ERM (Open)](https://d3nevzfk7ii3be.cloudfront.net/igi/wxIL1BxhhFNGNUjA.huge) | [Coin/Pancake (Encapsulated)](http://i.imgur.com/Sg5M79t.png) | ? | ?
-**Vibration force direction (to wrist)** | Parallel | Parallel | Perpendicular  | Perpendicular | Parallel | ? | ?
-**Button type**| [Membrane switches w/ metal snap domes](https://d3nevzfk7ii3be.cloudfront.net/igi/LoVnALUCjGR1gOny.huge) | Membrane switches w/ metal snap domes | [Micro switches](https://d3nevzfk7ii3be.cloudfront.net/igi/F4RgkjRjtU2XYIl4.huge) | Micro switches | Micro switches | ? | ?
-**Flash storage** | FCC ID "WATCH": 4 MB | 8 MB | 16 MB | 16 MB | 16 MB | 8 MB | 16 MB
+|**RGB LED** | | ✓ | | | | | 
+|**Vibrating motor type** | Coin/Pancake (Encapsulated) | Coin/Pancake (Encapsulated) | Pager Motor/ERM (Open) | Pager Motor/ERM (Open) | Coin/Pancake (Encapsulated) | ? | ?
+|**Vibration force direction (to wrist)** | Parallel | Parallel | Perpendicular  | Perpendicular | Parallel | ? | ?
+|**Button type**| Membrane switches w/ metal snap domes | Membrane switches w/ metal snap domes | Micro switches | Micro switches | Micro switches | ? | ?
+|**Flash storage** | FCC ID "WATCH": 4 MB | 8 MB | 16 MB | 16 MB | 16 MB | 8 MB | 16 MB
 ||FCC ID "WATCHA": 8 MB | ||
-**[Max app size (code+heap)](https://developer.getpebble.com/guides/#hardware-comparison)** | 24 kB ([64&nbsp;kB](http://developer.getpebble.com/blog/2015/04/03/The-Road-To-Pebble-SDK-3.0-In-Ten-Questions/#what-is-really-happening-when-i-compile-an-app-today-to-be-compatible-with-all-pebbles)*) | 24 kB ([64&nbsp;kB](http://developer.getpebble.com/blog/2015/04/03/The-Road-To-Pebble-SDK-3.0-In-Ten-Questions/#what-is-really-happening-when-i-compile-an-app-today-to-be-compatible-with-all-pebbles)*)| 64 kB | 64 kB | 64 kB | 64 kB | 128 kB
-**[Max resource size](https://developer.getpebble.com/guides/#hardware-comparison)** | 96 kB ([256&nbsp;kB](http://developer.getpebble.com/blog/2015/04/03/The-Road-To-Pebble-SDK-3.0-In-Ten-Questions/#what-is-really-happening-when-i-compile-an-app-today-to-be-compatible-with-all-pebbles)*) | 96 kB ([256&nbsp;kB](http://developer.getpebble.com/blog/2015/04/03/The-Road-To-Pebble-SDK-3.0-In-Ten-Questions/#what-is-really-happening-when-i-compile-an-app-today-to-be-compatible-with-all-pebbles)*)| 256 kB | 256 kB | 256 kB | 256 kB | 512 kB
-**CPU** | [ARM Cortex-M3](http://www.arm.com/products/processors/cortex-m/cortex-m3.php) | [ARM Cortex-M3](http://www.arm.com/products/processors/cortex-m/cortex-m3.php) | [ARM Cortex-M4](http://www.arm.com/products/processors/cortex-m/cortex-m4-processor.php) | [ARM Cortex-M4](http://www.arm.com/products/processors/cortex-m/cortex-m4-processor.php) | [ARM Cortex-M4](http://www.arm.com/products/processors/cortex-m/cortex-m4-processor.php) | [ARM Cortex M4](http://www.arm.com/products/processors/cortex-m/cortex-m4-processor.php) |  [ARM Cortex M7](http://www.arm.com/products/processors/cortex-m/cortex-m7-processor.php)
-**CPU speed ([as implemented](https://developer.getpebble.com/guides/#hardware-comparison))** | 64 MHz | 64 MHz | 100 MHz | 100 MHz | 100 MHz | 100 MHz | 144 MHz
-**CPU speed (mfg. rating)** | [120 MHz](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1575/LN1433) | 120 MHz | [180 MHz](http://www.st.com/web/en/catalog/mmc/FM141/SC1169/SS1577?sc=stm32f4) | 180 MHz | 180 MHz
-**[FPU \(Floating Point Unit\)](http://en.wikipedia.org/wiki/Floating-point_unit)** | | | [✓ (unsupported)](http://www.reddit.com/r/pebbledevelopers/comments/314uvg/what_would_you_like_to_know_about_pebble_sdk_30/cpz2y8e?context=1) | [✓ (unsupported)](http://www.reddit.com/r/pebbledevelopers/comments/314uvg/what_would_you_like_to_know_about_pebble_sdk_30/cpz2y8e?context=1) | [✓ (unsupported)](http://www.reddit.com/r/pebbledevelopers/comments/314uvg/what_would_you_like_to_know_about_pebble_sdk_30/cpz2y8e?context=1) | [✓ (unsupported)](http://www.reddit.com/r/pebbledevelopers/comments/314uvg/what_would_you_like_to_know_about_pebble_sdk_30/cpz2y8e?context=1) | [✓ (unsupported)](http://www.reddit.com/r/pebbledevelopers/comments/314uvg/what_would_you_like_to_know_about_pebble_sdk_30/cpz2y8e?context=1)
-**FCC ID (RGQ-xxx)**|WATCH, WATCHA|WATCH2|501|511|601|
-
-
+|**Max app size (code+heap)** | 24 kB (64 kB) | 24 kB (64 kB)| 64 kB | 64 kB | 64 kB | 64 kB | 128 kB
+|**Max resource size** | 96 kB (256 kB) | 96 kB (256 kB)| 256 kB | 256 kB | 256 kB | 256 kB | 512 kB
+|**CPU** | ARM Cortex-M3 | ARM Cortex-M3 | ARM Cortex-M4 | ARM Cortex-M4 | ARM Cortex-M4 | ARM Cortex M4 | ARM Cortex M7
+|**CPU speed (as implemented)** | 64 MHz | 64 MHz | 100 MHz | 100 MHz | 100 MHz | 100 MHz | 144 MHz
+|**CPU speed (mfg. rating)** | 120 MHz | 120 MHz | 180 MHz | 180 MHz | 180 MHz
+|**FPU \(Floating Point Unit\)** | | | ✓ (unsupported) | ✓ (unsupported) | ✓ (unsupported) | ✓ (unsupported) | ✓ (unsupported)
+|**FCC ID (RGQ-xxx)**|WATCH, WATCHA|WATCH2|501|511|601| ? | ?
