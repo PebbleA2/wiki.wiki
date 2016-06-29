@@ -19,7 +19,7 @@
 |**Polarized sunglasses OK** | | | ✓ | ✓ | ✓ | ? | ?
 |**Screen tearing defect eliminated** | | | ✓ | ✓ | ✓ | ✓ | ✓
 |**Optical Bonded display** | | | | ✓ |   | ✓ | ✓
-|**Knurled buttons** | | | | ✓ | | ✓
+|**Knurled buttons** | | | | ✓ | | | ✓
 |**Microphone** | | | ✓ | ✓ | ✓ | ✓ | ✓
 |**Compass** | ✓ | ✓ | ✓ | ✓ | ✓ |  | ✓
 |**Heart Rate Monitor** | | |   |   |   | ✓ (P2 HR only) | ✓
